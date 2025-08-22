@@ -1,0 +1,74 @@
+  
+  body {
+         background-color: hsl(0, 0%, 8%);
+         color: hsl(0, 0%, 100%);
+         font-size: 14px;
+     }
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family:"Inter", sans-serif;
+}
+
+nav img {
+    height:100px ;
+    width:100px ;
+    margin-top: 50px;
+    border-radius: 50%;
+}
+.frist{
+    width:400px ;
+    height:610px ;
+    background-color:hsl(0, 0%, 12%);
+    border-radius: 15px;
+    margin-top: 150px;
+    margin-left: 600px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+nav h3{
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+nav h5{
+    font-size: 13px;
+    margin-top: 11px;
+    color:hsl(75, 94%, 57%);
+}
+nav p{
+    margin-top: 25px;
+    font-size: 15px;
+}
+.content{
+    margin-top: 25px;
+    margin-left: 15px;
+
+}
+.content a{
+text-decoration: none;
+color: white; 
+border: 1px solid hsl(0, 0%, 20%);
+border-radius: 8px;
+padding: 5px;
+width: 85%;
+height: 45px;
+display: flex;
+background-color: hsl(0, 0%, 20%);
+align-items: center; /* يوسّط النص رأسيًا */
+ justify-content: center; /* يوسّط النص جوه الزر */
+ margin-left:20px;
+}
+.content a:hover{
+color:black;
+background-color:hsl(75, 94%, 57%) ;
+}
+
+
+
+
+
